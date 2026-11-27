@@ -9,7 +9,10 @@ and energy. For more information on Joulescope, see
 [www.joulescope.com](https://www.joulescope.com).
 
 This joulescope-examples repository contains examples for how to use the
-joulescope package in your own Python scripts and programs.  
+Joulescope Python packages in your own Python scripts and programs.  For new
+code, start with the pyjoulescope_driver examples.  The
+[Python examples](https://docs.joulescope.com/en/software/pyjoulescope_examples/index.html)
+page on docs.joulescope.com lists the scripts by task.
 
 If you just want to use Joulescope, you can 
 [download](https://www.joulescope.com/download) the application.
@@ -41,7 +44,7 @@ Clone this repository to your computer:
     git clone https://github.com/jetperch/pyjoulescope_examples.git
 
 Alternatively, you can just 
-[download the latest](https://github.com/jetperch/pyjoulescope_examples/archive/master.zip) 
+[download the latest](https://github.com/jetperch/pyjoulescope_examples/archive/refs/heads/main.zip) 
 version directly from GitHub, and then extract the ZIP file.
 
 Next, cd into the repository directory:

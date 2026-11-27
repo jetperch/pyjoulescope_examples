@@ -20,6 +20,15 @@
 This file contains the list of changes made to pyjoulescope_examples.
 
 
+## 1.0.3
+
+2026 Nov 27
+
+* README: link the Python examples page on docs.joulescope.com, recommend
+  the pyjoulescope_driver examples for new code, and fix the download link,
+  which pointed at the old master branch.
+
+
 ## 1.0.2
 
 2026 Oct 16
